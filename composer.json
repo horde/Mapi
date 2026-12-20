@@ -11,16 +11,16 @@
             "role": "lead"
         }
     ],
-    "time": "2026-07-08",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
         "php": "^8.1",
-        "horde/date": "^3 || dev-FRAMEWORK_6_0",
-        "horde/exception": "^3 || dev-FRAMEWORK_6_0",
+        "horde/date": "^3",
+        "horde/exception": "^3",
         "ext-bcmath": "*"
     },
     "require-dev": {
-        "horde/test": "^3 || dev-FRAMEWORK_6_0"
+        "horde/test": "^3"
     },
     "suggest": {},
     "autoload": {
@@ -38,7 +38,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "2.x-dev"
+            "dev-FRAMEWORK_6_1": "2.x-dev"
         }
     }
 }
